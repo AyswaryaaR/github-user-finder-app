@@ -1,16 +1,27 @@
-# React + Vite
+# GitHub User Finder Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
+A React-based application that allows users to search for GitHub profiles and fetch real-time user data using the GitHub API.
 
-Currently, two official plugins are available:
+## Tech Stack
+* React
+* JavaScript
+* CSS
+* Git / GitHub API
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+* Search for any GitHub user by username
+* Display user profile details (avatar, followers, repos)
+* View public repositories
+* Handles API data fetching and loading states
 
-## React Compiler
+## Learnings
+* Learned how to integrate external APIs in a React application
+* Practiced handling asynchronous data using fetch
+* Improved understanding of React hooks (useState, useEffect)
+* Gained experience in conditional rendering and error handling
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## GitHub User Finder Preview
 
-## Expanding the ESLint configuration
+<img width="956" height="624" alt="image" src="https://github.com/user-attachments/assets/1005a869-4e8d-434f-94df-4bacd9d8b275" />
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
